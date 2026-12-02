@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:24:05.843Z",
+  "updatedAt": "2026-12-02T16:24:28.980Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -28,6 +28,13 @@
       "completed": false,
       "createdAt": "2026-12-02T16:24:05.841Z",
       "dueDate": "2026-12-05"
+    },
+    {
+      "id": "8a9c78d9-142b-458f-942d-8438045c26f3",
+      "title": "Complete docker",
+      "completed": false,
+      "createdAt": "2026-12-02T16:24:28.980Z",
+      "dueDate": "2026-12-03"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:24:28.980Z",
+  "updatedAt": "2026-12-02T16:25:07.137Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -35,6 +35,12 @@
       "completed": false,
       "createdAt": "2026-12-02T16:24:28.980Z",
       "dueDate": "2026-12-03"
+    },
+    {
+      "id": "6b1db9b0-05c5-4957-927d-6730061cc9a1",
+      "title": "Apply to jobs",
+      "completed": false,
+      "createdAt": "2026-12-02T16:25:07.137Z"
     }
   ]
 }

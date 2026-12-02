@@ -1,20 +1,25 @@
-# Builds the app and publishes it to GitHub Pages on every push to main.
-# One-time setup: repo Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# Builds the app and publishes it to GitHub Pages on every push to main,
+# including the commits made when you add, edit or delete a todo.
+#
+# Why on every save: while Settings → Pages → Source is "Deploy from a branch",
+# GitHub also runs its own "pages build and deployment" on each push, which
+# publishes the raw source code (a blank page). This workflow then publishes
+# the built app again, after GitHub's own build has finished, so the site
+# fixes itself within about a minute, with no manual runs needed.
+# (Setting Source to "GitHub Actions" stops GitHub's own build entirely.)
 
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
-    # Saving a todo from the hosted app commits todos.json; that alone
-    # doesn't change the app, so it shouldn't redeploy it.
-    paths-ignore: [todos.json]
-  workflow_dispatch: # allows running it by hand from the Actions tab
+  workflow_dispatch: # still lets you run it by hand from the Actions tab
 
 permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read # to see whether GitHub's own Pages build is still running
 
 # Only one deployment at a time; a newer push replaces a queued one.
 concurrency:
@@ -50,5 +55,24 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Publish after GitHub's own Pages build, so the built app is what stays live.
+      - name: Wait for GitHub's own Pages build to finish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          for i in $(seq 1 36); do
+            busy=$(gh api "repos/$REPO/actions/runs?per_page=30" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed")] | length' \
+              || echo 0)
+            if [ "$busy" = "0" ]; then
+              echo "GitHub's own Pages build is not running; publishing now."
+              exit 0
+            fi
+            echo "GitHub's own Pages build is still running; waiting 5s ($i/36)…"
+            sleep 5
+          done
+          echo "Waited 3 minutes; publishing anyway."
+
       - id: deployment
         uses: actions/deploy-pages@v4

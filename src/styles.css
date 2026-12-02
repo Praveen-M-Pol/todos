@@ -121,6 +121,9 @@ button:disabled, input:disabled { opacity: 0.55; cursor: not-allowed; }
 .page { padding: 48px 16px; }
 
 .card {
+  /* One vertical gap for every row: header → task box → due row → filter tabs
+     → divider → first todo. Change it here to space them all evenly. */
+  --row-gap: 14px;
   max-width: 640px;
   margin: 0 auto;
   background: var(--card);
@@ -214,7 +217,27 @@ h1 { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
 }
 .field:focus { border-color: var(--brand); background: var(--field-focus-bg); box-shadow: 0 0 0 4px var(--brand-soft); }
 .field.grow { flex: 1; min-width: 0; font-size: 1rem; }
-.field.date { padding: 7px 10px; font-size: 0.85rem; }
+/* --date-pad-x is shared with .date-placeholder so the label and a picked date line up. */
+.field.date { --date-pad-x: 20px; padding: 7px var(--date-pad-x); font-size: 0.85rem; }
+/* iPhone/iPad: keep the picked date left-aligned inside that padding. */
+.field.date::-webkit-date-and-time-value { text-align: left; margin: 0; }
+
+/* Date input with a "Date" placeholder (see DateField.tsx). While empty and not
+   focused, the browser's own "mm/dd/yyyy" is hidden and the label shows instead. */
+.date-field { --date-pad-x: 20px; position: relative; display: inline-flex; }
+.date-field .field.date { width: 100%; }
+.date-field.is-empty .field.date:not(:focus) { color: transparent; }
+.date-placeholder {
+  position: absolute;
+  left: calc(var(--date-pad-x) + 1.5px); /* input padding + border, so it lines up with picked dates */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  color: var(--muted);
+  pointer-events: none; /* clicks go through to the input and open the picker */
+}
+.date-field.is-empty .field.date:focus + .date-placeholder { display: none; }
+.date-field .field.date:disabled + .date-placeholder { opacity: 0.55; }
 
 .btn {
   display: inline-flex;
@@ -245,9 +268,9 @@ h1 { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
 .ghost.small { font-size: 0.85rem; }
 
 /* ---------- Composer ---------- */
-.composer { padding: 22px 28px 8px; display: flex; flex-direction: column; gap: 12px; }
+.composer { padding: var(--row-gap) 28px 0; display: flex; flex-direction: column; gap: var(--row-gap); }
 .composer-row { display: flex; gap: 10px; align-items: center; }
-.due-row { flex-wrap: wrap; gap: 8px; }
+.due-row { flex-wrap: wrap; gap: var(--row-gap) 8px; } /* when the date field wraps (phones), it gets the same gap as other rows */
 .due-caption { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-right: 2px; }
 
 .chip {
@@ -269,7 +292,7 @@ h1 { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
-  padding: 14px 28px;
+  padding: var(--row-gap) 28px;
   border-bottom: 1px solid var(--line);
 }
 .tabs { display: flex; gap: 4px; padding: 4px; background: var(--tab-bg); border-radius: 12px; }
@@ -322,7 +345,8 @@ h1 { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
 .sort select:focus { border-color: var(--brand); }
 
 /* ---------- List ---------- */
-.list { list-style: none; margin: 0; padding: 8px 16px; min-height: 120px; }
+/* Top padding + the first todo's 6px margin = --row-gap below the divider. */
+.list { list-style: none; margin: 0; padding: calc(var(--row-gap) - 6px) 16px 8px; min-height: 120px; }
 
 .item {
   position: relative;
@@ -488,7 +512,7 @@ h1 { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
 @media (hover: none) {
   .icon-btn { width: 40px; height: 40px; }
   .icon-btn svg { width: 18px; height: 18px; }
-  .chip { padding: 9px 14px; }
+  .chip { padding: 7px 14px; }
   .tab { padding: 9px 12px; }
   .item:active { background: var(--press-bg); }
 }
@@ -533,16 +557,16 @@ h1 { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
   .stat-label { font-size: 0.68rem; line-height: 1.2; }
 
   /* 16px text stops iOS Safari from zooming in when a field is tapped. */
-  .field, .field.date, .sort select, .edit-form .field:not(.date) { font-size: 16px; }
+  .field, .field.date, .sort select, .edit-form .field:not(.date), .date-placeholder { font-size: 16px; }
 
-  .composer { padding-top: 16px; gap: 10px; }
+  .card { --row-gap: 12px; }
   .btn { padding: 11px 14px; }
-  .due-row .field.date { flex: 1 1 140px; }
+  .due-row .date-field { flex: 1 1 140px; }
   /* iOS shows an empty date input as a thin sliver; give it a real size. */
-  .field.date { min-height: 44px; -webkit-appearance: none; appearance: none; }
+  .field.date { min-height: 38px; -webkit-appearance: none; appearance: none; }
 
   /* Tabs fill the width; scroll sideways if they still don't fit. */
-  .toolbar { padding-top: 12px; padding-bottom: 12px; gap: 10px; }
+  .toolbar { row-gap: var(--row-gap); } /* when Sort wraps below the tabs */
   .tabs {
     flex: 1 1 100%;
     overflow-x: auto;
@@ -552,14 +576,14 @@ h1 { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
   .tab { flex: 1 0 auto; justify-content: center; }
   .sort { margin-left: auto; }
 
-  .list { padding: 6px 10px; }
+  .list { padding: calc(var(--row-gap) - 6px) 10px 6px; }
   .item { gap: 12px; padding: 10px 6px 10px 14px; margin: 6px 0; }
   .title { font-size: 1rem; }
   .actions { gap: 0; }
 
   /* Edit form stacks: title on its own line, then date and buttons. */
   .edit-form .field:not(.date) { flex: 1 1 100%; min-width: 0; }
-  .edit-form .field.date { flex: 1 1 140px; }
+  .edit-form .date-field { flex: 1 1 140px; }
   .edit-form .btn, .edit-form .ghost { padding: 10px 14px; }
 }
 

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { Todo } from './types';
+import DateField from './DateField';
 import { dueLabel, dueState } from './dates';
 import { CalendarIcon, CheckIcon, PencilIcon, TrashIcon } from './icons';
 
@@ -53,13 +54,7 @@ export default function TodoItem({ todo, readOnly = false, onUpdate, onDelete }:
             onChange={(e) => setDraftTitle(e.target.value)}
             aria-label="Todo title"
           />
-          <input
-            className="field date"
-            type="date"
-            value={draftDue}
-            onChange={(e) => setDraftDue(e.target.value)}
-            aria-label="Due date"
-          />
+          <DateField value={draftDue} onChange={setDraftDue} aria-label="Due date" />
           {draftDue && (
             <button type="button" className="ghost small" onClick={() => setDraftDue('')}>
               No date

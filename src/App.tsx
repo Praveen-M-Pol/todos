@@ -9,6 +9,7 @@ import {
   writeTodos,
 } from './fileStorage';
 import GithubConnect from './GithubConnect';
+import DateField from './DateField';
 import TodoItem from './TodoItem';
 import { daysUntil, isOverdue, todayKey, updatedLabel } from './dates';
 import { MoonIcon, PlusIcon, SunIcon } from './icons';
@@ -271,12 +272,10 @@ export default function App() {
                 </button>
               );
             })}
-            <input
-              className="field date"
-              type="date"
+            <DateField
               min={todayKey()}
               value={dueDate}
-              onChange={(e) => setDueDate(e.target.value)}
+              onChange={setDueDate}
               disabled={!canEdit}
               aria-label="Due date"
             />

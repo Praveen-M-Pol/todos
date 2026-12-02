@@ -1,12 +1,6 @@
 {
-  "updatedAt": "2026-12-02T15:12:58.640Z",
+  "updatedAt": "2026-12-02T15:22:27.500Z",
   "todos": [
-    {
-      "id": "2aede3a5-5151-449c-8ba5-d7b0feced81f",
-      "title": "hi",
-      "completed": false,
-      "createdAt": "2026-12-02T14:29:59.874Z"
-    },
     {
       "id": "ea0e2160-74f3-443d-9549-750b2c070da6",
       "title": "hello",

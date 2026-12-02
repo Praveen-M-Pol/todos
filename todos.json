@@ -1,12 +1,6 @@
 {
-  "updatedAt": "2026-12-02T15:58:47.282Z",
+  "updatedAt": "2026-12-02T15:58:51.123Z",
   "todos": [
-    {
-      "id": "ea0e2160-74f3-443d-9549-750b2c070da6",
-      "title": "hello",
-      "completed": true,
-      "createdAt": "2026-12-02T15:01:07.409Z"
-    },
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
       "title": "Call movate",

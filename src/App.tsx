@@ -1,5 +1,14 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { readTodos, writeTodos } from './fileStorage';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  AuthError,
+  ConflictError,
+  forgetToken,
+  getToken,
+  readTodos,
+  storageMode,
+  writeTodos,
+} from './fileStorage';
+import GithubConnect from './GithubConnect';
 import TodoItem from './TodoItem';
 import { daysUntil, isOverdue, todayKey, updatedLabel } from './dates';
 import { MoonIcon, PlusIcon, SunIcon } from './icons';
@@ -58,37 +67,89 @@ export default function App() {
   const [status, setStatus] = useState('Loading todos…');
   const [error, setError] = useState('');
   const [updatedAt, setUpdatedAt] = useState<string | null>(null);
-  const writeQueue = useRef<Promise<void>>(Promise.resolve());
+  // Locally the app can always save; the hosted app needs a GitHub token on this device.
+  const [connected, setConnected] = useState(() => storageMode === 'file' || !!getToken());
+  const pending = useRef<Todo[] | null>(null); // newest list waiting to be saved
+  const saving = useRef(false);
   const { theme, toggleTheme } = useTheme();
 
-  // Load todos from todos.json on startup.
-  useEffect(() => {
-    readTodos()
-      .then(({ todos: list, updatedAt }) => {
-        setTodos(list);
-        setUpdatedAt(updatedAt);
-        setLoaded(true);
-        setStatus(`Loaded ${list.length} todo${list.length === 1 ? '' : 's'}`);
-      })
-      .catch((e) => {
+  const canEdit = loaded && connected;
+
+  /** (Re)load the list. `quiet` skips the status message (used for background refreshes). */
+  const load = useCallback(async (quiet = false) => {
+    try {
+      const { todos: list, updatedAt } = await readTodos();
+      // Don't replace the screen if a change was made while this was loading.
+      if (saving.current || pending.current) return;
+      setTodos(list);
+      setUpdatedAt(updatedAt);
+      setLoaded(true);
+      if (!quiet) setStatus(`Loaded ${list.length} todo${list.length === 1 ? '' : 's'}`);
+    } catch (e) {
+      if (!quiet) {
         setStatus('');
         setError(`Could not load todos: ${errorMessage(e)}`);
-      });
+      }
+    }
   }, []);
 
-  // Every change updates the screen AND rewrites todos.json. Writes are queued
-  // so rapid edits are saved in order and never overlap.
+  useEffect(() => {
+    void load();
+  }, [load]);
+
+  // When you come back to the tab (e.g. after editing on your phone), fetch the latest list.
+  useEffect(() => {
+    const onVisible = () => {
+      if (document.visibilityState === 'visible' && loaded) void load(true);
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, [load, loaded]);
+
+  // Every change updates the screen at once and is then saved. Saves run one at a
+  // time; if several changes happen during a save, only the newest list is sent next.
   function commit(next: Todo[]) {
     setTodos(next);
     setStatus('Saving…');
-    writeQueue.current = writeQueue.current
-      .then(() => writeTodos(next))
-      .then((savedAt) => {
+    pending.current = next;
+    if (!saving.current) void flush();
+  }
+
+  async function flush() {
+    saving.current = true;
+    while (pending.current) {
+      const list = pending.current;
+      pending.current = null;
+      try {
+        const savedAt = await writeTodos(list);
         setUpdatedAt(savedAt);
-        setStatus(`Saved at ${new Date(savedAt).toLocaleTimeString()}`);
         setError('');
-      })
-      .catch((e: unknown) => setError(`Save failed: ${errorMessage(e)}`));
+        if (!pending.current) setStatus(`Saved at ${new Date(savedAt).toLocaleTimeString()}`);
+      } catch (e) {
+        pending.current = null;
+        saving.current = false;
+        if (e instanceof ConflictError) {
+          // Never overwrite the other device's changes: show the latest list instead.
+          await load(true);
+          setError('Your list was changed on another device, so the latest version is shown. Please redo your last change.');
+        } else if (e instanceof AuthError) {
+          forgetToken();
+          setConnected(false);
+          setError(e.message);
+        } else {
+          setError(`Save failed: ${errorMessage(e)}`);
+        }
+        setStatus('');
+        return;
+      }
+    }
+    saving.current = false;
+  }
+
+  function disconnect() {
+    forgetToken();
+    setConnected(false);
+    setStatus('Disconnected. This device can now only view todos.');
   }
 
   function addTodo(e: React.FormEvent<HTMLFormElement>) {
@@ -166,7 +227,19 @@ export default function App() {
           <p className="progress-label">{progress}% complete</p>
         </header>
 
-        {/* Disabled until the file has loaded, so a failed load can't overwrite it. */}
+        {storageMode === 'github' && !connected && (
+          <GithubConnect
+            onConnected={() => {
+              setConnected(true);
+              setError('');
+              setStatus('Connected. Changes now save to GitHub.');
+              void load(true);
+            }}
+          />
+        )}
+
+        {/* Disabled until the list has loaded (so a failed load can't overwrite it)
+            and, on the hosted app, until this device is connected to GitHub. */}
         <form onSubmit={addTodo} className="composer">
           <div className="composer-row">
             <input
@@ -175,10 +248,10 @@ export default function App() {
               value={text}
               onChange={(e) => setText(e.target.value)}
               placeholder="What needs to be done?"
-              disabled={!loaded}
+              disabled={!canEdit}
               aria-label="New todo"
             />
-            <button className="btn" type="submit" disabled={!loaded || !text.trim()}>
+            <button className="btn" type="submit" disabled={!canEdit || !text.trim()}>
               <PlusIcon /> Add
             </button>
           </div>
@@ -192,7 +265,7 @@ export default function App() {
                   type="button"
                   className={`chip ${dueDate === value ? 'selected' : ''}`}
                   onClick={() => setDueDate(dueDate === value ? '' : value)}
-                  disabled={!loaded}
+                  disabled={!canEdit}
                 >
                   {q.label}
                 </button>
@@ -204,7 +277,7 @@ export default function App() {
               min={todayKey()}
               value={dueDate}
               onChange={(e) => setDueDate(e.target.value)}
-              disabled={!loaded}
+              disabled={!canEdit}
               aria-label="Due date"
             />
             {dueDate && (
@@ -248,21 +321,36 @@ export default function App() {
                 ? 'Nothing overdue. Nice work!'
                 : filter === 'completed'
                   ? 'Nothing finished yet.'
-                  : 'No todos here. Add one above.'}
+                  : canEdit
+                    ? 'No todos here. Add one above.'
+                    : 'No todos here.'}
             </li>
           )}
           {visible.map((t) => (
-            <TodoItem key={t.id} todo={t} onUpdate={updateTodo} onDelete={deleteTodo} />
+            <TodoItem
+              key={t.id}
+              todo={t}
+              readOnly={!canEdit}
+              onUpdate={updateTodo}
+              onDelete={deleteTodo}
+            />
           ))}
         </ul>
 
         <footer className="footer">
           <span className={error ? 'error' : 'status'}>{error || status}</span>
-          {counts.completed > 0 && (
-            <button className="ghost small" onClick={clearCompleted}>
-              Clear completed
-            </button>
-          )}
+          <div className="footer-actions">
+            {canEdit && counts.completed > 0 && (
+              <button className="ghost small" onClick={clearCompleted}>
+                Clear completed
+              </button>
+            )}
+            {storageMode === 'github' && connected && (
+              <button className="ghost small" onClick={disconnect} title="Forget the GitHub token on this device">
+                Disconnect
+              </button>
+            )}
+          </div>
         </footer>
       </main>
     </div>

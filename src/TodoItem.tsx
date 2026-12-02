@@ -5,16 +5,19 @@ import { CalendarIcon, CheckIcon, PencilIcon, TrashIcon } from './icons';
 
 interface TodoItemProps {
   todo: Todo;
+  /** View-only: no ticking, editing or deleting. */
+  readOnly?: boolean;
   onUpdate: (id: string, changes: Partial<Omit<Todo, 'id'>>) => void;
   onDelete: (id: string) => void;
 }
 
-export default function TodoItem({ todo, onUpdate, onDelete }: TodoItemProps) {
+export default function TodoItem({ todo, readOnly = false, onUpdate, onDelete }: TodoItemProps) {
   const [editing, setEditing] = useState(false);
   const [draftTitle, setDraftTitle] = useState(todo.title);
   const [draftDue, setDraftDue] = useState(todo.dueDate ?? '');
 
   function startEditing() {
+    if (readOnly) return;
     setDraftTitle(todo.title);
     setDraftDue(todo.dueDate ?? '');
     setEditing(true);
@@ -80,6 +83,7 @@ export default function TodoItem({ todo, onUpdate, onDelete }: TodoItemProps) {
         onClick={() => onUpdate(todo.id, { completed: !todo.completed })}
         aria-label={todo.completed ? 'Mark as not done' : 'Mark as done'}
         aria-pressed={todo.completed}
+        disabled={readOnly}
       >
         <CheckIcon />
       </button>
@@ -94,19 +98,21 @@ export default function TodoItem({ todo, onUpdate, onDelete }: TodoItemProps) {
         )}
       </div>
 
-      <div className="actions">
-        <button className="icon-btn" onClick={startEditing} aria-label="Edit" title="Edit">
-          <PencilIcon />
-        </button>
-        <button
-          className="icon-btn danger"
-          onClick={() => onDelete(todo.id)}
-          aria-label="Delete"
-          title="Delete"
-        >
-          <TrashIcon />
-        </button>
-      </div>
+      {!readOnly && (
+        <div className="actions">
+          <button className="icon-btn" onClick={startEditing} aria-label="Edit" title="Edit">
+            <PencilIcon />
+          </button>
+          <button
+            className="icon-btn danger"
+            onClick={() => onDelete(todo.id)}
+            aria-label="Delete"
+            title="Delete"
+          >
+            <TrashIcon />
+          </button>
+        </div>
+      )}
     </li>
   );
 }

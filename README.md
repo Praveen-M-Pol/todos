@@ -2,6 +2,8 @@
 
 A todo app built with React and TypeScript that saves your todos to a plain JSON file, `todos.json`, in the project folder. There is no database and no separate backend server: the Vite dev server that runs the app also reads and writes the file.
 
+**Live demo:** <https://praveen-m-pol.github.io/todos/>. The online version saves to `todos.json` in this repository, so your laptop and phone share one list (see [Hosting on GitHub Pages](#hosting-on-github-pages)).
+
 ## Features
 
 - **Add, edit, complete and delete** todos. Every change is saved to `todos.json` straight away.
@@ -89,15 +91,53 @@ There is **no login**. With `npm run dev`, only this computer can reach the app.
 2. On a phone connected to the same Wi-Fi, open the **Network** address it prints, for example `http://192.168.1.20:5173`.
 3. If Windows asks whether Node.js can use the network, allow it on **private** networks.
 
+## Hosting on GitHub Pages
+
+GitHub Pages only serves files, so the hosted app can't use the Vite server. Instead it reads and saves `todos.json` **in this GitHub repository** through GitHub's API, so every device shares the same list:
+
+| Where the app runs | Where todos are saved |
+|---|---|
+| `npm run dev`, `npm run dev:phone`, `npm run preview` | `todos.json` in your local project folder |
+| GitHub Pages | `todos.json` in the repository on GitHub (each save is a commit) |
+
+### Connecting a device
+
+Anyone can **view** the hosted list. To **add or edit** todos, each device needs a GitHub access token:
+
+1. Create a [fine-grained token](https://github.com/settings/personal-access-tokens/new).
+2. Under **Repository access**, choose **Only select repositories** and pick this repository.
+3. Under **Permissions → Repository permissions**, set **Contents** to **Read and write**, then generate the token.
+4. In the hosted app, click **Connect** and paste the token.
+
+The token is stored only in that browser (localStorage). Use **Disconnect** at the bottom of the app to remove it. Treat the token like a password: anyone who has it can change files in the repository.
+
+### Syncing between devices
+
+- **Refreshing:** the app fetches the latest list when it opens and whenever you switch back to its tab.
+- **Conflicts:** if another device saved since this one last loaded the list, the save is refused and the latest list is shown instead, so nothing is overwritten. Just redo your last change.
+
+### Deploying
+
+The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds the app and publishes it on every push to `main`. Commits that only change `todos.json` (your saves) don't trigger a redeploy. To turn it on (once per repository):
+
+1. On GitHub, open the repository's **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Push to `main`, or run the workflow from the **Actions** tab.
+
+The build uses relative paths (`base: './'` in [`vite.config.ts`](vite.config.ts)), so it works from a sub-folder such as `/todos/`. The workflow sets `VITE_GITHUB_REPO` to the repository it runs in, which turns on GitHub storage.
+
 ## Limitations
 
-- **The app only saves while Vite is running** (`npm run dev`, `npm run dev:phone` or `npm run preview`). If you upload `dist/` to a static host such as GitHub Pages, the page loads but can't load or save todos.
-- **There is one shared list.** Everyone who opens the app sees and edits the same `todos.json`.
-- **Two open tabs don't sync.** If the app is open in two tabs or on two devices, each one keeps its own copy until reloaded, and the last save wins.
+- **The todos are public.** The hosted list is stored in this public repository, so anyone can read it.
+- **Local and hosted lists are the same file in two places.** Saves from the hosted app are commits on GitHub, and `npm run dev` saves to your local copy. Run `git pull` before working locally, and avoid editing in both places without syncing, or `todos.json` will have merge conflicts.
+- **Each save is a commit**, so the repository's history grows with every change.
+- **No live updates.** Another device's changes appear when you reopen or switch back to the app, not instantly.
 
 ## Project structure
 
 ```
+├── .github/workflows/
+│   └── deploy.yml        Builds and publishes to GitHub Pages
 ├── index.html            Page shell; sets the theme before the page draws
 ├── todoFilePlugin.ts     Vite add-on that reads and writes todos.json
 ├── vite.config.ts        Vite configuration
@@ -106,11 +146,13 @@ There is **no login**. With `npm run dev`, only this computer can reach the app.
     ├── main.tsx          Starts React
     ├── App.tsx           Main screen: header, add form, filters, list
     ├── TodoItem.tsx      One todo, with inline editing
-    ├── fileStorage.ts    Loads and saves todos through /api/todos
+    ├── fileStorage.ts    Loads and saves todos (local todos.json or GitHub)
+    ├── GithubConnect.tsx Connect a device to GitHub on the hosted app
     ├── dates.ts          Due-date and "last updated" labels
     ├── theme.ts          Light and dark mode
     ├── icons.tsx         Inline SVG icons
     ├── types.ts          Shared TypeScript types
+    ├── vite-env.d.ts     Types for the build settings (VITE_GITHUB_REPO)
     └── styles.css        All styles, including the dark theme
 ```
 

@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T15:22:27.500Z",
+  "updatedAt": "2026-12-02T15:50:36.603Z",
   "todos": [
     {
       "id": "ea0e2160-74f3-443d-9549-750b2c070da6",
       "title": "hello",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-02T15:01:07.409Z"
     }
   ]

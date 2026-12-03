@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:28:21.681Z",
+  "updatedAt": "2026-12-03T06:33:29.352Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -82,6 +82,12 @@
       "title": "Rabbit mq message service",
       "completed": false,
       "createdAt": "2026-12-03T06:26:30.114Z"
+    },
+    {
+      "id": "34dcf850-ec66-4cec-8635-cce6d87f4d2d",
+      "title": "Difference between types and interface in typescript",
+      "completed": false,
+      "createdAt": "2026-12-03T06:33:29.352Z"
     }
   ]
 }

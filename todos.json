@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:33:29.352Z",
+  "updatedAt": "2026-12-03T06:33:40.959Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -87,7 +87,8 @@
       "id": "34dcf850-ec66-4cec-8635-cce6d87f4d2d",
       "title": "Difference between types and interface in typescript",
       "completed": false,
-      "createdAt": "2026-12-03T06:33:29.352Z"
+      "createdAt": "2026-12-03T06:33:29.352Z",
+      "dueDate": "2026-12-03"
     }
   ]
 }

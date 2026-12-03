@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:33:40.959Z",
+  "updatedAt": "2026-12-03T06:34:01.396Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -89,6 +89,12 @@
       "completed": false,
       "createdAt": "2026-12-03T06:33:29.352Z",
       "dueDate": "2026-12-03"
+    },
+    {
+      "id": "bf9b3321-44d9-4316-a2f0-c1109cb4cc33",
+      "title": "Types in typescript",
+      "completed": false,
+      "createdAt": "2026-12-03T06:34:01.396Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:26:12.565Z",
+  "updatedAt": "2026-12-03T06:26:30.114Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -76,6 +76,12 @@
       "title": "Kafka message service",
       "completed": false,
       "createdAt": "2026-12-03T06:26:12.564Z"
+    },
+    {
+      "id": "d213faa6-4aaa-46d5-bf08-01289b413695",
+      "title": "Rabbit mq message service",
+      "completed": false,
+      "createdAt": "2026-12-03T06:26:30.114Z"
     }
   ]
 }

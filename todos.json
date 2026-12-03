@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:15:34.896Z",
+  "updatedAt": "2026-12-03T10:15:40.218Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -39,7 +39,7 @@
     {
       "id": "8ee22e0f-e332-4ac4-9159-7d3d77e07d74",
       "title": "Egg rice",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-03T04:55:58.174Z",
       "dueDate": "2026-12-03"
     },

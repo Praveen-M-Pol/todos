@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:44:51.491Z",
+  "updatedAt": "2026-12-03T05:46:50.634Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -11,7 +11,7 @@
     {
       "id": "3a29158a-3f58-4034-9f31-87492a78dcd6",
       "title": "Call vidhya incedo",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-02T15:58:47.282Z",
       "dueDate": "2026-12-03"
     },

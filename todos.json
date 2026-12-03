@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T10:15:27.923Z",
+  "updatedAt": "2026-12-03T10:15:34.896Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
       "title": "Call movate",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-02T15:58:26.038Z",
       "dueDate": "2026-12-03"
     },

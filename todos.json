@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:22:34.962Z",
+  "updatedAt": "2026-12-03T01:23:11.587Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -41,6 +41,13 @@
       "title": "Apply to jobs",
       "completed": false,
       "createdAt": "2026-12-02T16:25:07.137Z",
+      "dueDate": "2026-12-03"
+    },
+    {
+      "id": "b88b90d6-523a-47c6-916d-215a077781df",
+      "title": "Micro service architecture",
+      "completed": false,
+      "createdAt": "2026-12-03T01:23:11.585Z",
       "dueDate": "2026-12-03"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:34:16.377Z",
+  "updatedAt": "2026-12-03T07:18:13.532Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -96,6 +96,12 @@
       "completed": false,
       "createdAt": "2026-12-03T06:34:01.396Z",
       "dueDate": "2026-12-03"
+    },
+    {
+      "id": "c3cc46a8-3303-4281-995d-7d14c56bc940",
+      "title": "Fast api",
+      "completed": false,
+      "createdAt": "2026-12-03T07:18:13.532Z"
     }
   ]
 }

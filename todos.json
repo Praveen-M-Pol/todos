@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:27:41.733Z",
+  "updatedAt": "2026-12-04T00:16:34.834Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -41,13 +41,6 @@
       "title": "Egg rice",
       "completed": true,
       "createdAt": "2026-12-03T04:55:58.174Z",
-      "dueDate": "2026-12-03"
-    },
-    {
-      "id": "373976de-a0bf-4e98-b740-674d175979d2",
-      "title": "Call Sanjay in afternoon",
-      "completed": false,
-      "createdAt": "2026-12-03T05:07:14.761Z",
       "dueDate": "2026-12-03"
     },
     {

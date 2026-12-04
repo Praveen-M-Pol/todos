@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:16:48.261Z",
+  "updatedAt": "2026-12-04T17:42:55.105Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -89,6 +89,13 @@
       "completed": false,
       "createdAt": "2026-12-03T07:18:13.532Z",
       "dueDate": "2026-12-03"
+    },
+    {
+      "id": "8472243b-50f6-422a-a2db-be7a3f17eae0",
+      "title": "Reply to synechron email",
+      "completed": false,
+      "createdAt": "2026-12-04T17:42:55.105Z",
+      "dueDate": "2026-12-05"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:46:05.500Z",
+  "updatedAt": "2026-12-05T08:06:02.070Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -116,6 +116,13 @@
       "title": "This week only learning, from next week applying to jobs",
       "completed": false,
       "createdAt": "2026-12-05T03:43:38.289Z"
+    },
+    {
+      "id": "925b012d-5f8f-4d2a-8c28-1b1b81fa0287",
+      "title": "Angular",
+      "completed": false,
+      "createdAt": "2026-12-05T08:06:02.065Z",
+      "dueDate": "2026-12-05"
     }
   ]
 }

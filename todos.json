@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:43:29.822Z",
+  "updatedAt": "2026-12-05T03:43:38.302Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -110,6 +110,12 @@
       "completed": false,
       "createdAt": "2026-12-04T17:43:29.822Z",
       "dueDate": "2026-12-05"
+    },
+    {
+      "id": "5eca4578-c0cc-43a0-b81e-4120e194c5d8",
+      "title": "This week only learning, from next week applying to jobs",
+      "completed": false,
+      "createdAt": "2026-12-05T03:43:38.289Z"
     }
   ]
 }

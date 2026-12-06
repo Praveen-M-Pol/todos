@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:24:11.034Z",
+  "updatedAt": "2026-12-06T15:24:43.628Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -86,6 +86,13 @@
       "title": "Shaving",
       "completed": false,
       "createdAt": "2026-12-06T15:24:11.034Z",
+      "dueDate": "2026-12-07"
+    },
+    {
+      "id": "fb69aa99-8d81-4200-830a-078f3f1039b8",
+      "title": "Visit shiva temple",
+      "completed": false,
+      "createdAt": "2026-12-06T15:24:43.628Z",
       "dueDate": "2026-12-07"
     }
   ]

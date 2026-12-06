@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:18:17.661Z",
+  "updatedAt": "2026-12-06T15:18:48.460Z",
   "todos": [
     {
       "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
@@ -115,6 +115,13 @@
       "completed": false,
       "createdAt": "2026-12-05T08:06:02.065Z",
       "dueDate": "2026-12-05"
+    },
+    {
+      "id": "5fee140a-1af4-4f5e-a188-67142123e972",
+      "title": "Call synechron",
+      "completed": false,
+      "createdAt": "2026-12-06T15:18:48.460Z",
+      "dueDate": "2026-12-07"
     }
   ]
 }

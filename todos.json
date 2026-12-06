@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:24:01.426Z",
+  "updatedAt": "2026-12-06T15:24:11.034Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -79,6 +79,13 @@
       "title": "Bring shell",
       "completed": false,
       "createdAt": "2026-12-06T15:24:01.425Z",
+      "dueDate": "2026-12-07"
+    },
+    {
+      "id": "a7c0ad3b-ee34-4477-a062-d8e56eb3f85e",
+      "title": "Shaving",
+      "completed": false,
+      "createdAt": "2026-12-06T15:24:11.034Z",
       "dueDate": "2026-12-07"
     }
   ]

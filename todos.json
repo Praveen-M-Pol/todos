@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:32:18.654Z",
+  "updatedAt": "2026-12-06T21:01:34.211Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -100,6 +100,13 @@
       "title": "Using turnery operators in ngclass and ngstyle",
       "completed": false,
       "createdAt": "2026-12-06T15:32:09.525Z",
+      "dueDate": "2026-12-07"
+    },
+    {
+      "id": "581f0e7f-6440-4651-9384-97b2db0053c6",
+      "title": "Bring shampoo",
+      "completed": false,
+      "createdAt": "2026-12-06T21:01:34.205Z",
       "dueDate": "2026-12-07"
     }
   ]

@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-06T15:18:48.460Z",
+  "updatedAt": "2026-12-06T15:18:59.794Z",
   "todos": [
-    {
-      "id": "0bf3bf31-d377-4a29-8519-702a82e6aa6c",
-      "title": "Call movate",
-      "completed": true,
-      "createdAt": "2026-12-02T15:58:26.038Z",
-      "dueDate": "2026-12-03"
-    },
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
       "title": "Complete aws",
@@ -21,20 +14,6 @@
       "completed": false,
       "createdAt": "2026-12-02T16:24:28.980Z",
       "dueDate": "2026-12-08"
-    },
-    {
-      "id": "b88b90d6-523a-47c6-916d-215a077781df",
-      "title": "Micro service architecture",
-      "completed": true,
-      "createdAt": "2026-12-03T01:23:11.585Z",
-      "dueDate": "2026-12-03"
-    },
-    {
-      "id": "8ee22e0f-e332-4ac4-9159-7d3d77e07d74",
-      "title": "Egg rice",
-      "completed": true,
-      "createdAt": "2026-12-03T04:55:58.174Z",
-      "dueDate": "2026-12-03"
     },
     {
       "id": "39225e72-0e1e-4c75-a0c8-4355dfc74622",
@@ -70,38 +49,10 @@
       "createdAt": "2026-12-03T06:26:30.114Z"
     },
     {
-      "id": "34dcf850-ec66-4cec-8635-cce6d87f4d2d",
-      "title": "Difference between types and interface in typescript",
-      "completed": true,
-      "createdAt": "2026-12-03T06:33:29.352Z",
-      "dueDate": "2026-12-03"
-    },
-    {
-      "id": "bf9b3321-44d9-4316-a2f0-c1109cb4cc33",
-      "title": "Types in typescript",
-      "completed": true,
-      "createdAt": "2026-12-03T06:34:01.396Z",
-      "dueDate": "2026-12-03"
-    },
-    {
       "id": "c3cc46a8-3303-4281-995d-7d14c56bc940",
       "title": "Fast api",
       "completed": false,
       "createdAt": "2026-12-03T07:18:13.532Z"
-    },
-    {
-      "id": "8472243b-50f6-422a-a2db-be7a3f17eae0",
-      "title": "Reply to synechron email",
-      "completed": true,
-      "createdAt": "2026-12-04T17:42:55.105Z",
-      "dueDate": "2026-12-05"
-    },
-    {
-      "id": "2fd58eab-fdff-4355-ab22-9ad8cf8337ea",
-      "title": "Interview at 12",
-      "completed": true,
-      "createdAt": "2026-12-04T17:43:17.439Z",
-      "dueDate": "2026-12-05"
     },
     {
       "id": "5eca4578-c0cc-43a0-b81e-4120e194c5d8",

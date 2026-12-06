@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:19:26.492Z",
+  "updatedAt": "2026-12-06T15:24:01.426Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -72,6 +72,13 @@
       "title": "Call synechron",
       "completed": false,
       "createdAt": "2026-12-06T15:18:48.460Z",
+      "dueDate": "2026-12-07"
+    },
+    {
+      "id": "b63927f5-6195-44f6-9e27-e1a49d8d3826",
+      "title": "Bring shell",
+      "completed": false,
+      "createdAt": "2026-12-06T15:24:01.425Z",
       "dueDate": "2026-12-07"
     }
   ]

@@ -64,7 +64,7 @@ export default function App() {
   const [text, setText] = useState('');
   const [dueDate, setDueDate] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
-  const [sort, setSort] = useState<SortOrder>('added');
+  const [sort, setSort] = useState<SortOrder>('due'); // due date first by default
   const [status, setStatus] = useState('Loading todos…');
   const [error, setError] = useState('');
   const [updatedAt, setUpdatedAt] = useState<string | null>(null);
@@ -304,8 +304,8 @@ export default function App() {
           <label className="sort">
             Sort
             <select value={sort} onChange={(e) => setSort(e.target.value as SortOrder)}>
-              <option value="added">Newest first</option>
               <option value="due">Due date</option>
+              <option value="added">Newest first</option>
             </select>
           </label>
         </div>

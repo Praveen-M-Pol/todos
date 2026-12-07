@@ -9,7 +9,7 @@ A todo app built with React and TypeScript that saves your todos to a plain JSON
 - **Add, edit, complete and delete** todos. Every change is saved to `todos.json` straight away.
 - **Due dates (optional).** Pick **Today**, **Tomorrow** or **Next week**, or choose any date. Labels such as "Today", "Tomorrow" or "2 days overdue" are coloured red when overdue, amber when due today and blue when due within 3 days.
 - **Filters** for All, Active, Overdue and Done, each with a count.
-- **Sorting** by newest first (new todos appear at the top) or by due date.
+- **Sorting** by due date (the default: earliest first, undated todos next, finished ones last) or by newest first.
 - **Header** with today's date, when your todos were last saved, counts for to do, due today, overdue and done, and a progress bar.
 - **Dark mode.** It follows your device's setting until you choose a theme with the toggle, then remembers your choice in that browser.
 - **Works on phones**, with large tap targets and space for screen notches.

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:59:00.797Z",
+  "updatedAt": "2026-12-07T16:57:47.776Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -91,7 +91,7 @@
     {
       "id": "390426e6-5939-4ba6-8ce0-6a09e3968ab4",
       "title": "Using turnery operators in ngclass and ngstyle",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-06T15:32:09.525Z",
       "dueDate": "2026-12-07"
     },

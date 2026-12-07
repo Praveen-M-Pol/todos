@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:01:43.355Z",
+  "updatedAt": "2026-12-07T04:36:23.676Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -105,7 +105,7 @@
     {
       "id": "581f0e7f-6440-4651-9384-97b2db0053c6",
       "title": "Bring shampoo",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-06T21:01:34.205Z",
       "dueDate": "2026-12-07"
     },

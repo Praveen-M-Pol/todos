@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:58:09.692Z",
+  "updatedAt": "2026-12-07T16:58:36.560Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -68,45 +68,10 @@
       "dueDate": "2026-12-08"
     },
     {
-      "id": "b63927f5-6195-44f6-9e27-e1a49d8d3826",
-      "title": "Bring shell",
-      "completed": true,
-      "createdAt": "2026-12-06T15:24:01.425Z",
-      "dueDate": "2026-12-07"
-    },
-    {
-      "id": "a7c0ad3b-ee34-4477-a062-d8e56eb3f85e",
-      "title": "Shaving",
-      "completed": true,
-      "createdAt": "2026-12-06T15:24:11.034Z",
-      "dueDate": "2026-12-07"
-    },
-    {
       "id": "fb69aa99-8d81-4200-830a-078f3f1039b8",
       "title": "Visit shiva temple",
       "completed": false,
       "createdAt": "2026-12-06T15:24:43.628Z",
-      "dueDate": "2026-12-07"
-    },
-    {
-      "id": "390426e6-5939-4ba6-8ce0-6a09e3968ab4",
-      "title": "Using turnery operators in ngclass and ngstyle",
-      "completed": true,
-      "createdAt": "2026-12-06T15:32:09.525Z",
-      "dueDate": "2026-12-07"
-    },
-    {
-      "id": "581f0e7f-6440-4651-9384-97b2db0053c6",
-      "title": "Bring shampoo",
-      "completed": true,
-      "createdAt": "2026-12-06T21:01:34.205Z",
-      "dueDate": "2026-12-07"
-    },
-    {
-      "id": "d5d4bc6f-a5d5-44dd-9fae-818606a50005",
-      "title": "Nail cutting",
-      "completed": true,
-      "createdAt": "2026-12-06T21:01:43.355Z",
       "dueDate": "2026-12-07"
     },
     {

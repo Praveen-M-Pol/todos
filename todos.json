@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:34:00.025Z",
+  "updatedAt": "2026-12-07T13:34:04.379Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -84,7 +84,7 @@
     {
       "id": "a7c0ad3b-ee34-4477-a062-d8e56eb3f85e",
       "title": "Shaving",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-06T15:24:11.034Z",
       "dueDate": "2026-12-07"
     },

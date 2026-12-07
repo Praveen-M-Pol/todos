@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:58:36.560Z",
+  "updatedAt": "2026-12-07T17:03:30.725Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -72,7 +72,7 @@
       "title": "Visit shiva temple",
       "completed": false,
       "createdAt": "2026-12-06T15:24:43.628Z",
-      "dueDate": "2026-12-07"
+      "dueDate": "2026-12-12"
     },
     {
       "id": "be247f5c-2655-44ce-a584-d874778f119f",

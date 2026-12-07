@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:36:27.640Z",
+  "updatedAt": "2026-12-07T13:34:00.025Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -112,7 +112,7 @@
     {
       "id": "d5d4bc6f-a5d5-44dd-9fae-818606a50005",
       "title": "Nail cutting",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-06T21:01:43.355Z",
       "dueDate": "2026-12-07"
     }

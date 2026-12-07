@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:39:50.809Z",
+  "updatedAt": "2026-12-07T13:59:00.797Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -121,6 +121,13 @@
       "title": "Get info from movate",
       "completed": false,
       "createdAt": "2026-12-07T13:39:50.809Z",
+      "dueDate": "2026-12-08"
+    },
+    {
+      "id": "dcb962c4-b415-45d2-bd94-e48f548bfee4",
+      "title": "Bring water",
+      "completed": false,
+      "createdAt": "2026-12-07T13:59:00.796Z",
       "dueDate": "2026-12-08"
     }
   ]

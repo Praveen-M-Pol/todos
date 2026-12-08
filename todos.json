@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:29:22.601Z",
+  "updatedAt": "2026-12-08T16:29:24.579Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -84,7 +84,7 @@
     {
       "id": "bbdb3e30-ffef-451b-b3d4-9f3448bb6214",
       "title": "Get info from movate",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-07T13:39:50.809Z",
       "dueDate": "2026-12-08"
     },

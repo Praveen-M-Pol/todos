@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:03:30.725Z",
+  "updatedAt": "2026-12-08T05:35:34.120Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -77,7 +77,7 @@
     {
       "id": "be247f5c-2655-44ce-a584-d874778f119f",
       "title": "Get info from soundarya",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-07T13:39:35.333Z",
       "dueDate": "2026-12-08"
     },

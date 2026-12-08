@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:29:57.130Z",
+  "updatedAt": "2026-12-08T16:30:20.742Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -73,27 +73,6 @@
       "completed": false,
       "createdAt": "2026-12-06T15:24:43.628Z",
       "dueDate": "2026-12-12"
-    },
-    {
-      "id": "be247f5c-2655-44ce-a584-d874778f119f",
-      "title": "Get info from soundarya",
-      "completed": true,
-      "createdAt": "2026-12-07T13:39:35.333Z",
-      "dueDate": "2026-12-08"
-    },
-    {
-      "id": "bbdb3e30-ffef-451b-b3d4-9f3448bb6214",
-      "title": "Get info from movate",
-      "completed": true,
-      "createdAt": "2026-12-07T13:39:50.809Z",
-      "dueDate": "2026-12-08"
-    },
-    {
-      "id": "dcb962c4-b415-45d2-bd94-e48f548bfee4",
-      "title": "Bring water",
-      "completed": true,
-      "createdAt": "2026-12-07T13:59:00.796Z",
-      "dueDate": "2026-12-08"
     }
   ]
 }

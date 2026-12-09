@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:13:09.230Z",
+  "updatedAt": "2026-12-09T12:13:20.906Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -77,7 +77,7 @@
     {
       "id": "6be2e2c9-6de3-4099-a045-b8afbb773507",
       "title": "Bring salt and pickle",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-09T04:16:51.873Z",
       "dueDate": "2026-12-09"
     },

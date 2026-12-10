@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:04:00.478Z",
+  "updatedAt": "2026-12-10T19:04:09.030Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -126,6 +126,13 @@
       "title": "useCallback hook",
       "completed": false,
       "createdAt": "2026-12-10T19:04:00.478Z",
+      "dueDate": "2026-12-11"
+    },
+    {
+      "id": "b86a3081-d0c4-42f7-92ca-7d880a135f25",
+      "title": "useMemo hook",
+      "completed": false,
+      "createdAt": "2026-12-10T19:04:09.030Z",
       "dueDate": "2026-12-11"
     }
   ]

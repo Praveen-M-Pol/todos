@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:02:24.980Z",
+  "updatedAt": "2026-12-10T19:02:32.399Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -34,7 +34,7 @@
       "title": "Using worker thread in code",
       "completed": false,
       "createdAt": "2026-12-03T05:59:40.462Z",
-      "dueDate": "2026-12-08"
+      "dueDate": "2026-12-12"
     },
     {
       "id": "0e899cc1-51b8-4489-89d6-15de0de367ed",

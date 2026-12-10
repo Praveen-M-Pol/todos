@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:05:59.552Z",
+  "updatedAt": "2026-12-10T19:45:36.203Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -154,6 +154,13 @@
       "title": "debounce time",
       "completed": false,
       "createdAt": "2026-12-10T19:05:42.743Z",
+      "dueDate": "2026-12-11"
+    },
+    {
+      "id": "c6ae8811-708e-4591-9199-27bc3952a954",
+      "title": "Event delegation",
+      "completed": false,
+      "createdAt": "2026-12-10T19:45:36.189Z",
       "dueDate": "2026-12-11"
     }
   ]

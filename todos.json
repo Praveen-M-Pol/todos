@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:30:31.131Z",
+  "updatedAt": "2026-12-11T17:30:37.431Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -74,12 +74,6 @@
       "title": "CDN",
       "completed": false,
       "createdAt": "2026-12-09T12:13:09.220Z"
-    },
-    {
-      "id": "f35f3480-3817-41fd-b27c-4fdc7d9ab4ad",
-      "title": "Aggregator functions",
-      "completed": false,
-      "createdAt": "2026-12-09T17:11:11.432Z"
     },
     {
       "id": "4f892108-0b55-4997-a2fe-212c2e33a610",

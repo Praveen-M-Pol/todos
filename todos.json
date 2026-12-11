@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:29:31.733Z",
+  "updatedAt": "2026-12-11T17:29:35.752Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -26,8 +26,7 @@
       "id": "787557c5-f0b7-4d76-a331-0e23bfcb849e",
       "title": "Using cluster in code",
       "completed": false,
-      "createdAt": "2026-12-03T05:59:17.454Z",
-      "dueDate": "2026-12-12"
+      "createdAt": "2026-12-03T05:59:17.454Z"
     },
     {
       "id": "14a4a3e4-8190-4bd8-8fc1-72d6ba869628",

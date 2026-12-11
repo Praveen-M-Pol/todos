@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:29:09.862Z",
+  "updatedAt": "2026-12-11T17:29:19.553Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -64,8 +64,7 @@
       "id": "925b012d-5f8f-4d2a-8c28-1b1b81fa0287",
       "title": "Angular",
       "completed": false,
-      "createdAt": "2026-12-05T08:06:02.065Z",
-      "dueDate": "2026-12-12"
+      "createdAt": "2026-12-05T08:06:02.065Z"
     },
     {
       "id": "fb69aa99-8d81-4200-830a-078f3f1039b8",

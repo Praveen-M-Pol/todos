@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:52:27.408Z",
+  "updatedAt": "2026-12-11T17:16:56.166Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -180,7 +180,7 @@
     {
       "id": "69f4a24e-2ead-4178-8462-4f758b557df1",
       "title": "abort controller",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T16:16:06.127Z",
       "dueDate": "2026-12-11"
     }

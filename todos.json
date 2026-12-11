@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:30:37.431Z",
+  "updatedAt": "2026-12-11T17:30:45.896Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -63,66 +63,10 @@
       "dueDate": "2026-12-14"
     },
     {
-      "id": "6be2e2c9-6de3-4099-a045-b8afbb773507",
-      "title": "Bring salt and pickle",
-      "completed": true,
-      "createdAt": "2026-12-09T04:16:51.873Z",
-      "dueDate": "2026-12-09"
-    },
-    {
       "id": "89412366-e658-4440-ae1f-295c313c6278",
       "title": "CDN",
       "completed": false,
       "createdAt": "2026-12-09T12:13:09.220Z"
-    },
-    {
-      "id": "4f892108-0b55-4997-a2fe-212c2e33a610",
-      "title": "usage of hooks",
-      "completed": true,
-      "createdAt": "2026-12-10T19:01:41.719Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "8d30bfc2-000d-4e19-8b88-4cf18330d0e1",
-      "title": "custom hook",
-      "completed": true,
-      "createdAt": "2026-12-10T19:01:48.954Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "3886370f-56ea-43a5-b100-d71343195634",
-      "title": "api call in useEffect",
-      "completed": true,
-      "createdAt": "2026-12-10T19:03:20.590Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "a692540f-6d07-42ad-8f1f-ba397b7e499b",
-      "title": "searching elements live",
-      "completed": true,
-      "createdAt": "2026-12-10T19:03:39.873Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "3e9268fe-ca08-4bba-b35d-d3e173518213",
-      "title": "useCallback hook",
-      "completed": true,
-      "createdAt": "2026-12-10T19:04:00.478Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "b86a3081-d0c4-42f7-92ca-7d880a135f25",
-      "title": "useMemo hook",
-      "completed": true,
-      "createdAt": "2026-12-10T19:04:09.030Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "02d8cea6-b2bd-47e6-a94a-8707e56066a3",
-      "title": "lazy loading",
-      "completed": true,
-      "createdAt": "2026-12-10T19:04:26.930Z",
-      "dueDate": "2026-12-11"
     },
     {
       "id": "3b5e619c-8085-4f62-8e4b-84929b78018e",
@@ -132,38 +76,10 @@
       "dueDate": "2026-12-11"
     },
     {
-      "id": "6b9e8f61-d7b0-438e-972b-75484fcbe1c4",
-      "title": "debounce time",
-      "completed": true,
-      "createdAt": "2026-12-10T19:05:42.743Z",
-      "dueDate": "2026-12-11"
-    },
-    {
       "id": "c6ae8811-708e-4591-9199-27bc3952a954",
       "title": "Event delegation",
       "completed": false,
       "createdAt": "2026-12-10T19:45:36.189Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "e553e42b-0a8b-4864-b84d-fa1ee81dd4a9",
-      "title": "Context api",
-      "completed": true,
-      "createdAt": "2026-12-11T08:18:36.902Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "2b587698-dad6-4ac1-82d8-71fd309774f0",
-      "title": "post form data",
-      "completed": true,
-      "createdAt": "2026-12-11T16:15:54.001Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "69f4a24e-2ead-4178-8462-4f758b557df1",
-      "title": "abort controller",
-      "completed": true,
-      "createdAt": "2026-12-11T16:16:06.127Z",
       "dueDate": "2026-12-11"
     },
     {

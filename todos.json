@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:29:58.971Z",
+  "updatedAt": "2026-12-11T17:30:31.131Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -48,12 +48,6 @@
       "title": "Fast api",
       "completed": false,
       "createdAt": "2026-12-03T07:18:13.532Z"
-    },
-    {
-      "id": "5eca4578-c0cc-43a0-b81e-4120e194c5d8",
-      "title": "This week only learning, from next week applying to jobs",
-      "completed": false,
-      "createdAt": "2026-12-05T03:43:38.289Z"
     },
     {
       "id": "925b012d-5f8f-4d2a-8c28-1b1b81fa0287",

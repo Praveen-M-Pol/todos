@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:13:09.024Z",
+  "updatedAt": "2026-12-11T08:13:13.494Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -117,7 +117,7 @@
     {
       "id": "a692540f-6d07-42ad-8f1f-ba397b7e499b",
       "title": "searching elements live",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-10T19:03:39.873Z",
       "dueDate": "2026-12-11"
     },

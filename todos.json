@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:24:50.446Z",
+  "updatedAt": "2026-12-11T15:44:13.158Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -166,7 +166,7 @@
     {
       "id": "e553e42b-0a8b-4864-b84d-fa1ee81dd4a9",
       "title": "Context api",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T08:18:36.902Z",
       "dueDate": "2026-12-11"
     }

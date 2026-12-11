@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:13:13.494Z",
+  "updatedAt": "2026-12-11T08:18:36.911Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -161,6 +161,13 @@
       "title": "Event delegation",
       "completed": false,
       "createdAt": "2026-12-10T19:45:36.189Z",
+      "dueDate": "2026-12-11"
+    },
+    {
+      "id": "e553e42b-0a8b-4864-b84d-fa1ee81dd4a9",
+      "title": "Context api",
+      "completed": false,
+      "createdAt": "2026-12-11T08:18:36.902Z",
       "dueDate": "2026-12-11"
     }
   ]

@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-11T17:29:53.104Z",
+  "updatedAt": "2026-12-11T17:29:58.971Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
       "title": "Complete aws",
       "completed": false,
-      "createdAt": "2026-12-02T16:24:05.841Z",
-      "dueDate": "2026-12-12"
+      "createdAt": "2026-12-02T16:24:05.841Z"
     },
     {
       "id": "8a9c78d9-142b-458f-942d-8438045c26f3",

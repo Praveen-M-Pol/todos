@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:45:36.203Z",
+  "updatedAt": "2026-12-11T08:13:05.562Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -152,7 +152,7 @@
     {
       "id": "6b9e8f61-d7b0-438e-972b-75484fcbe1c4",
       "title": "debounce time",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-10T19:05:42.743Z",
       "dueDate": "2026-12-11"
     },

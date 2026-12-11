@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:29:35.752Z",
+  "updatedAt": "2026-12-11T17:29:40.342Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -19,8 +19,7 @@
       "id": "39225e72-0e1e-4c75-a0c8-4355dfc74622",
       "title": "Ngrx Angular",
       "completed": false,
-      "createdAt": "2026-12-03T05:58:22.927Z",
-      "dueDate": "2026-12-12"
+      "createdAt": "2026-12-03T05:58:22.927Z"
     },
     {
       "id": "787557c5-f0b7-4d76-a331-0e23bfcb849e",

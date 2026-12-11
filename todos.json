@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:13:05.562Z",
+  "updatedAt": "2026-12-11T08:13:09.024Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -110,7 +110,7 @@
     {
       "id": "3886370f-56ea-43a5-b100-d71343195634",
       "title": "api call in useEffect",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-10T19:03:20.590Z",
       "dueDate": "2026-12-11"
     },

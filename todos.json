@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:24:48.263Z",
+  "updatedAt": "2026-12-11T14:24:50.446Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -96,7 +96,7 @@
     {
       "id": "4f892108-0b55-4997-a2fe-212c2e33a610",
       "title": "usage of hooks",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-10T19:01:41.719Z",
       "dueDate": "2026-12-11"
     },

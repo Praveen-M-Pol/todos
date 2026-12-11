@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:18:36.911Z",
+  "updatedAt": "2026-12-11T14:24:45.698Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -131,7 +131,7 @@
     {
       "id": "b86a3081-d0c4-42f7-92ca-7d880a135f25",
       "title": "useMemo hook",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-10T19:04:09.030Z",
       "dueDate": "2026-12-11"
     },

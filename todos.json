@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:17:01.173Z",
+  "updatedAt": "2026-12-13T03:35:21.138Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -124,6 +124,13 @@
       "title": "Changes added to react 19",
       "completed": false,
       "createdAt": "2026-12-13T03:16:39.379Z",
+      "dueDate": "2026-12-13"
+    },
+    {
+      "id": "65c734e0-aeaf-4bc5-92b7-e2984e06dc87",
+      "title": "How to secure an database",
+      "completed": false,
+      "createdAt": "2026-12-13T03:35:21.132Z",
       "dueDate": "2026-12-13"
     }
   ]

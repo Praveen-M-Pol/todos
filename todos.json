@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:02:21.456Z",
+  "updatedAt": "2026-12-13T03:02:48.261Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -103,6 +103,13 @@
       "title": "AWS",
       "completed": false,
       "createdAt": "2026-12-13T03:02:21.451Z",
+      "dueDate": "2026-12-13"
+    },
+    {
+      "id": "5b4cf7c0-10aa-459a-ba4c-8d8928c499e9",
+      "title": "Bring groceries",
+      "completed": false,
+      "createdAt": "2026-12-13T03:02:48.261Z",
       "dueDate": "2026-12-13"
     }
   ]

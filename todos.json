@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:21:05.742Z",
+  "updatedAt": "2026-12-13T17:22:06.854Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -19,20 +19,6 @@
       "title": "Ngrx Angular",
       "completed": false,
       "createdAt": "2026-12-03T05:58:22.927Z"
-    },
-    {
-      "id": "787557c5-f0b7-4d76-a331-0e23bfcb849e",
-      "title": "Using cluster in code",
-      "completed": true,
-      "createdAt": "2026-12-03T05:59:17.454Z",
-      "dueDate": "2026-12-13"
-    },
-    {
-      "id": "14a4a3e4-8190-4bd8-8fc1-72d6ba869628",
-      "title": "Using worker thread in code",
-      "completed": true,
-      "createdAt": "2026-12-03T05:59:40.462Z",
-      "dueDate": "2026-12-13"
     },
     {
       "id": "0e899cc1-51b8-4489-89d6-15de0de367ed",
@@ -70,62 +56,6 @@
       "title": "CDN",
       "completed": false,
       "createdAt": "2026-12-09T12:13:09.220Z"
-    },
-    {
-      "id": "3b5e619c-8085-4f62-8e4b-84929b78018e",
-      "title": "mongodb operations",
-      "completed": true,
-      "createdAt": "2026-12-10T19:05:29.589Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "c6ae8811-708e-4591-9199-27bc3952a954",
-      "title": "Event delegation",
-      "completed": true,
-      "createdAt": "2026-12-10T19:45:36.189Z",
-      "dueDate": "2026-12-11"
-    },
-    {
-      "id": "088ed6cb-9604-45a2-bddc-8bef89817950",
-      "title": "longest subString",
-      "completed": true,
-      "createdAt": "2026-12-11T17:28:57.578Z",
-      "dueDate": "2026-12-12"
-    },
-    {
-      "id": "2ca1e1f7-aaf8-4f55-930e-2b5af97a156b",
-      "title": "Change resume",
-      "completed": true,
-      "createdAt": "2026-12-13T02:59:06.298Z",
-      "dueDate": "2026-12-13"
-    },
-    {
-      "id": "5b4cf7c0-10aa-459a-ba4c-8d8928c499e9",
-      "title": "Bring groceries",
-      "completed": true,
-      "createdAt": "2026-12-13T03:02:48.261Z",
-      "dueDate": "2026-12-13"
-    },
-    {
-      "id": "52881b65-b936-4d34-809f-74badf0506ba",
-      "title": "Higher order components in react",
-      "completed": true,
-      "createdAt": "2026-12-13T03:16:26.703Z",
-      "dueDate": "2026-12-13"
-    },
-    {
-      "id": "d39dc41c-173f-4b20-8360-8a810853fa9b",
-      "title": "Changes added to react 19",
-      "completed": true,
-      "createdAt": "2026-12-13T03:16:39.379Z",
-      "dueDate": "2026-12-13"
-    },
-    {
-      "id": "65c734e0-aeaf-4bc5-92b7-e2984e06dc87",
-      "title": "How to secure an database",
-      "completed": true,
-      "createdAt": "2026-12-13T03:35:21.132Z",
-      "dueDate": "2026-12-13"
     },
     {
       "id": "d352b3a1-ae66-4787-8735-f74789c37b89",

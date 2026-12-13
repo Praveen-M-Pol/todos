@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:16:39.379Z",
+  "updatedAt": "2026-12-13T03:17:01.173Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -123,7 +123,8 @@
       "id": "d39dc41c-173f-4b20-8360-8a810853fa9b",
       "title": "Changes added to react 19",
       "completed": false,
-      "createdAt": "2026-12-13T03:16:39.379Z"
+      "createdAt": "2026-12-13T03:16:39.379Z",
+      "dueDate": "2026-12-13"
     }
   ]
 }

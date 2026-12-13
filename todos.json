@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:20:28.862Z",
+  "updatedAt": "2026-12-13T17:20:46.639Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -151,7 +151,8 @@
       "id": "99fc5d88-db32-4ce7-954f-83ad253039f5",
       "title": "gRPC",
       "completed": false,
-      "createdAt": "2026-12-13T17:20:28.857Z"
+      "createdAt": "2026-12-13T17:20:28.857Z",
+      "dueDate": "2026-12-15"
     }
   ]
 }

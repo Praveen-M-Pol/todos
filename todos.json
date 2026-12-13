@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:58:44.482Z",
+  "updatedAt": "2026-12-13T02:58:50.109Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -85,7 +85,7 @@
     {
       "id": "088ed6cb-9604-45a2-bddc-8bef89817950",
       "title": "longest subString",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T17:28:57.578Z",
       "dueDate": "2026-12-12"
     }

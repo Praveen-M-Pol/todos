@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:59:23.892Z",
+  "updatedAt": "2026-12-13T03:02:21.456Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -96,6 +96,13 @@
       "title": "Change resume",
       "completed": false,
       "createdAt": "2026-12-13T02:59:06.298Z",
+      "dueDate": "2026-12-13"
+    },
+    {
+      "id": "b4774d95-70e3-4cb7-9fff-c6dd34bee7f5",
+      "title": "AWS",
+      "completed": false,
+      "createdAt": "2026-12-13T03:02:21.451Z",
       "dueDate": "2026-12-13"
     }
   ]

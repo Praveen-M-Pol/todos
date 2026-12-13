@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:58:50.109Z",
+  "updatedAt": "2026-12-13T02:59:06.298Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -88,6 +88,13 @@
       "completed": true,
       "createdAt": "2026-12-11T17:28:57.578Z",
       "dueDate": "2026-12-12"
+    },
+    {
+      "id": "2ca1e1f7-aaf8-4f55-930e-2b5af97a156b",
+      "title": "Change resume",
+      "completed": false,
+      "createdAt": "2026-12-13T02:59:06.298Z",
+      "dueDate": "2026-12-13"
     }
   ]
 }

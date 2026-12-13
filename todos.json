@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:38:08.482Z",
+  "updatedAt": "2026-12-13T10:40:33.192Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -80,7 +80,7 @@
     {
       "id": "c6ae8811-708e-4591-9199-27bc3952a954",
       "title": "Event delegation",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-10T19:45:36.189Z",
       "dueDate": "2026-12-11"
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:30:45.896Z",
+  "updatedAt": "2026-12-13T02:58:44.482Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -71,7 +71,7 @@
     {
       "id": "3b5e619c-8085-4f62-8e4b-84929b78018e",
       "title": "mongodb operations",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-10T19:05:29.589Z",
       "dueDate": "2026-12-11"
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:27:33.990Z",
+  "updatedAt": "2026-12-14T16:22:37.666Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -108,6 +108,13 @@
       "title": "Streams in node",
       "completed": false,
       "createdAt": "2026-12-14T08:27:23.833Z",
+      "dueDate": "2026-12-14"
+    },
+    {
+      "id": "668f93d1-99eb-47d6-9870-525b550dc751",
+      "title": "Take interview in the morning",
+      "completed": false,
+      "createdAt": "2026-12-14T16:22:37.666Z",
       "dueDate": "2026-12-14"
     }
   ]

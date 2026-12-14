@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:13:54.617Z",
+  "updatedAt": "2026-12-14T05:14:13.944Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -60,7 +60,7 @@
     {
       "id": "d352b3a1-ae66-4787-8735-f74789c37b89",
       "title": "graphl",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-13T10:38:08.482Z",
       "dueDate": "2026-12-13"
     },

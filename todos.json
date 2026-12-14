@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:38:20.653Z",
+  "updatedAt": "2026-12-14T05:13:54.617Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -96,6 +96,12 @@
       "completed": false,
       "createdAt": "2026-12-14T00:38:20.646Z",
       "dueDate": "2026-12-14"
+    },
+    {
+      "id": "1c049911-47f5-4b93-a6e1-7f2ecdab8a4b",
+      "title": "Kafka",
+      "completed": false,
+      "createdAt": "2026-12-14T05:13:54.600Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:22:37.666Z",
+  "updatedAt": "2026-12-14T16:23:11.478Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -63,13 +63,6 @@
       "completed": true,
       "createdAt": "2026-12-13T10:38:08.482Z",
       "dueDate": "2026-12-13"
-    },
-    {
-      "id": "54fede29-95c5-48cc-9ebd-ec8bc948c913",
-      "title": "Take Mphasis test in evening",
-      "completed": false,
-      "createdAt": "2026-12-13T13:49:31.911Z",
-      "dueDate": "2026-12-14"
     },
     {
       "id": "99fc5d88-db32-4ce7-954f-83ad253039f5",

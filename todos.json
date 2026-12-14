@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:14:13.944Z",
+  "updatedAt": "2026-12-14T08:27:23.857Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -102,6 +102,13 @@
       "title": "Kafka",
       "completed": false,
       "createdAt": "2026-12-14T05:13:54.600Z"
+    },
+    {
+      "id": "62703df8-1fae-4570-b5cc-990a6bfb87ac",
+      "title": "Sreams in node",
+      "completed": false,
+      "createdAt": "2026-12-14T08:27:23.833Z",
+      "dueDate": "2026-12-14"
     }
   ]
 }

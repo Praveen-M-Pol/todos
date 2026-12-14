@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:23:11.478Z",
+  "updatedAt": "2026-12-14T16:31:05.748Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -109,6 +109,13 @@
       "completed": false,
       "createdAt": "2026-12-14T16:22:37.666Z",
       "dueDate": "2026-12-14"
+    },
+    {
+      "id": "5b730bc6-30b3-491a-9ea4-f2e64a1bcb40",
+      "title": "call pragya and ask about the interview",
+      "completed": false,
+      "createdAt": "2026-12-14T16:31:05.748Z",
+      "dueDate": "2026-12-15"
     }
   ]
 }

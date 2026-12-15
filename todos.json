@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:19:36.822Z",
+  "updatedAt": "2026-12-15T05:31:32.705Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -94,6 +94,13 @@
       "title": "Bring groceries",
       "completed": false,
       "createdAt": "2026-12-14T17:35:12.444Z",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "id": "ee4f98f4-22e4-42ac-b554-2f09dfce699d",
+      "title": "Python",
+      "completed": false,
+      "createdAt": "2026-12-15T05:31:32.705Z",
       "dueDate": "2026-12-15"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:31:32.705Z",
+  "updatedAt": "2026-12-15T13:05:24.644Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -92,7 +92,7 @@
     {
       "id": "121c6873-d818-4821-adfa-eea21843202b",
       "title": "Bring groceries",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-14T17:35:12.444Z",
       "dueDate": "2026-12-15"
     },

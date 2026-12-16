@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:50:47.467Z",
+  "updatedAt": "2026-12-16T15:51:03.485Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -116,6 +116,13 @@
       "completed": false,
       "createdAt": "2026-12-16T15:50:47.467Z",
       "dueDate": "2026-12-16"
+    },
+    {
+      "id": "646eb763-dd9f-4743-9aa6-62f9980dfe55",
+      "title": "Collet rental agreement",
+      "completed": false,
+      "createdAt": "2026-12-16T15:51:03.485Z",
+      "dueDate": "2026-12-17"
     }
   ]
 }

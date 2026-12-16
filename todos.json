@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:51:09.579Z",
+  "updatedAt": "2026-12-16T15:51:53.595Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -123,6 +123,12 @@
       "completed": false,
       "createdAt": "2026-12-16T15:51:03.485Z",
       "dueDate": "2026-12-17"
+    },
+    {
+      "id": "1b68e7ee-e6b6-4719-b4dd-3d89247c16d0",
+      "title": "Register in the gas agency",
+      "completed": false,
+      "createdAt": "2026-12-16T15:51:53.595Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:50:18.701Z",
+  "updatedAt": "2026-12-16T15:50:31.033Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -90,13 +90,6 @@
       "dueDate": "2026-12-16"
     },
     {
-      "id": "308befad-a3a7-4c3d-bc8d-39307eedd7f6",
-      "title": "Bring water",
-      "completed": true,
-      "createdAt": "2026-12-15T13:16:41.168Z",
-      "dueDate": "2026-12-16"
-    },
-    {
       "id": "9a226e26-30f9-461c-add8-13f5a1260412",
       "title": "Call sujata and get feedback",
       "completed": false,
@@ -115,13 +108,6 @@
       "title": "Call value labs",
       "completed": false,
       "createdAt": "2026-12-16T04:17:36.878Z",
-      "dueDate": "2026-12-16"
-    },
-    {
-      "id": "a64c1338-5483-4493-bf7c-a6e5c35928c3",
-      "title": "Call pragya",
-      "completed": true,
-      "createdAt": "2026-12-16T04:17:43.950Z",
       "dueDate": "2026-12-16"
     }
   ]

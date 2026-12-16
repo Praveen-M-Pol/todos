@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:05:30.128Z",
+  "updatedAt": "2026-12-16T04:05:44.558Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -81,13 +81,6 @@
       "title": "Kafka",
       "completed": false,
       "createdAt": "2026-12-14T05:13:54.600Z"
-    },
-    {
-      "id": "121c6873-d818-4821-adfa-eea21843202b",
-      "title": "Bring groceries",
-      "completed": true,
-      "createdAt": "2026-12-14T17:35:12.444Z",
-      "dueDate": "2026-12-15"
     },
     {
       "id": "ee4f98f4-22e4-42ac-b554-2f09dfce699d",

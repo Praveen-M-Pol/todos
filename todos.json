@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:05:20.062Z",
+  "updatedAt": "2026-12-16T04:05:30.128Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -75,13 +75,6 @@
       "title": "Build agents",
       "completed": false,
       "createdAt": "2026-12-13T17:34:18.556Z"
-    },
-    {
-      "id": "b9a2aac4-5f3a-4657-9b35-74620d59ba19",
-      "title": "Interview questions",
-      "completed": false,
-      "createdAt": "2026-12-14T00:38:20.646Z",
-      "dueDate": "2026-12-14"
     },
     {
       "id": "1c049911-47f5-4b93-a6e1-7f2ecdab8a4b",

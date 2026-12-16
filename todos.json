@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:59:32.003Z",
+  "updatedAt": "2026-12-16T18:26:57.626Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -150,6 +150,12 @@
       "completed": false,
       "createdAt": "2026-12-16T17:59:32.001Z",
       "dueDate": "2026-12-17"
+    },
+    {
+      "id": "cd7a8946-d780-4d5b-b9f4-3f6e5f455894",
+      "title": "Cybersecurity",
+      "completed": false,
+      "createdAt": "2026-12-16T18:26:57.626Z"
     }
   ]
 }

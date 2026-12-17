@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:46:01.498Z",
+  "updatedAt": "2026-12-17T06:53:21.512Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -87,13 +87,6 @@
       "title": "Python",
       "completed": false,
       "createdAt": "2026-12-15T05:31:32.705Z",
-      "dueDate": "2026-12-16"
-    },
-    {
-      "id": "9a226e26-30f9-461c-add8-13f5a1260412",
-      "title": "Call sujata and get feedback",
-      "completed": true,
-      "createdAt": "2026-12-16T04:05:03.565Z",
       "dueDate": "2026-12-16"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:23:16.522Z",
+  "updatedAt": "2026-12-17T03:39:12.657Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -133,7 +133,7 @@
     {
       "id": "b7cdf2c6-57fe-455b-ae6a-0f0d4f6ba3f5",
       "title": "Take ome-d",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-16T17:59:32.001Z",
       "dueDate": "2026-12-17"
     },

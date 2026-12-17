@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:26:57.626Z",
+  "updatedAt": "2026-12-17T02:23:16.522Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -129,20 +129,6 @@
       "title": "Register in the gas agency",
       "completed": false,
       "createdAt": "2026-12-16T15:51:53.595Z"
-    },
-    {
-      "id": "222c23fd-0375-4187-b74f-1eaca161ac84",
-      "title": "Cache",
-      "completed": true,
-      "createdAt": "2026-12-16T16:21:15.350Z",
-      "dueDate": "2026-12-17"
-    },
-    {
-      "id": "06a3880d-5079-4746-85cf-b73c829498d8",
-      "title": "Cookies",
-      "completed": true,
-      "createdAt": "2026-12-16T16:21:21.629Z",
-      "dueDate": "2026-12-17"
     },
     {
       "id": "b7cdf2c6-57fe-455b-ae6a-0f0d4f6ba3f5",

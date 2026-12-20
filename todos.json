@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:14:35.347Z",
+  "updatedAt": "2026-12-20T22:14:37.618Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -94,13 +94,6 @@
       "title": "Call Venkatesh",
       "completed": false,
       "createdAt": "2026-12-16T04:05:20.062Z",
-      "dueDate": "2026-12-16"
-    },
-    {
-      "id": "9a0da68b-fc24-49b3-956c-4f614752b255",
-      "title": "Call value labs",
-      "completed": false,
-      "createdAt": "2026-12-16T04:17:36.878Z",
       "dueDate": "2026-12-16"
     },
     {

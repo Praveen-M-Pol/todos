@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:38:09.458Z",
+  "updatedAt": "2026-12-23T16:38:12.849Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -90,20 +90,6 @@
       "dueDate": "2026-12-24"
     },
     {
-      "id": "fdf6a544-80be-4074-bb27-730d086edc2e",
-      "title": "Call Venkatesh",
-      "completed": true,
-      "createdAt": "2026-12-16T04:05:20.062Z",
-      "dueDate": "2026-12-16"
-    },
-    {
-      "id": "8d4ec2d5-8ee7-492f-973e-02e16ed3a18c",
-      "title": "Enquiry about gas agency",
-      "completed": true,
-      "createdAt": "2026-12-16T15:50:47.467Z",
-      "dueDate": "2026-12-17"
-    },
-    {
       "id": "646eb763-dd9f-4743-9aa6-62f9980dfe55",
       "title": "Collet rental agreement",
       "completed": false,
@@ -134,13 +120,6 @@
       "title": "Call lekha pwc",
       "completed": false,
       "createdAt": "2026-12-20T22:15:34.095Z",
-      "dueDate": "2026-12-24"
-    },
-    {
-      "id": "58f80356-ee36-4d91-bcb1-c1e683f182d5",
-      "title": "call pragya",
-      "completed": true,
-      "createdAt": "2026-12-22T05:55:46.897Z",
       "dueDate": "2026-12-24"
     },
     {

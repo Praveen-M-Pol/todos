@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T05:55:46.897Z",
+  "updatedAt": "2026-12-23T16:37:37.094Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
       "title": "Complete aws",
       "completed": false,
       "createdAt": "2026-12-02T16:24:05.841Z",
-      "dueDate": "2026-12-20"
+      "dueDate": "2026-12-27"
     },
     {
       "id": "8a9c78d9-142b-458f-942d-8438045c26f3",
@@ -47,7 +47,7 @@
     {
       "id": "fb69aa99-8d81-4200-830a-078f3f1039b8",
       "title": "Visit shiva temple",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-06T15:24:43.628Z",
       "dueDate": "2026-12-19"
     },
@@ -62,7 +62,7 @@
       "title": "gRPC",
       "completed": false,
       "createdAt": "2026-12-13T17:20:28.857Z",
-      "dueDate": "2026-12-20"
+      "dueDate": "2026-12-27"
     },
     {
       "id": "43a9d6aa-1c50-4bb2-b3d0-b6d5f630d370",
@@ -87,19 +87,19 @@
       "title": "Python",
       "completed": false,
       "createdAt": "2026-12-15T05:31:32.705Z",
-      "dueDate": "2026-12-16"
+      "dueDate": "2026-12-24"
     },
     {
       "id": "fdf6a544-80be-4074-bb27-730d086edc2e",
       "title": "Call Venkatesh",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-16T04:05:20.062Z",
       "dueDate": "2026-12-16"
     },
     {
       "id": "8d4ec2d5-8ee7-492f-973e-02e16ed3a18c",
       "title": "Enquiry about gas agency",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-16T15:50:47.467Z",
       "dueDate": "2026-12-17"
     },
@@ -131,16 +131,37 @@
     },
     {
       "id": "2a97bb7e-9516-466d-a8f3-48e40b4deb9b",
-      "title": "Call pwc",
+      "title": "Call lekha pwc",
       "completed": false,
       "createdAt": "2026-12-20T22:15:34.095Z",
-      "dueDate": "2026-12-22"
+      "dueDate": "2026-12-24"
     },
     {
       "id": "58f80356-ee36-4d91-bcb1-c1e683f182d5",
       "title": "call pragya",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-22T05:55:46.897Z",
+      "dueDate": "2026-12-24"
+    },
+    {
+      "id": "b42cab88-b426-4546-8ead-eff1732ce9bc",
+      "title": "call arun",
+      "completed": false,
+      "createdAt": "2026-12-23T16:35:18.195Z",
+      "dueDate": "2026-12-24"
+    },
+    {
+      "id": "fdb0e70a-b77a-4501-9521-6a0f1a5a821b",
+      "title": "complete AI test",
+      "completed": false,
+      "createdAt": "2026-12-23T16:35:39.690Z",
+      "dueDate": "2026-12-24"
+    },
+    {
+      "id": "ec5c5af2-ba63-4760-999f-3de243892d96",
+      "title": "enquire epam interview",
+      "completed": true,
+      "createdAt": "2026-12-23T16:35:59.034Z",
       "dueDate": "2026-12-24"
     }
   ]

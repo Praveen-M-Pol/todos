@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:47:59.135Z",
+  "updatedAt": "2026-12-24T15:48:32.097Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -114,20 +114,6 @@
       "completed": false,
       "createdAt": "2026-12-20T22:14:35.340Z",
       "dueDate": "2026-12-21"
-    },
-    {
-      "id": "2a97bb7e-9516-466d-a8f3-48e40b4deb9b",
-      "title": "Call lekha pwc",
-      "completed": true,
-      "createdAt": "2026-12-20T22:15:34.095Z",
-      "dueDate": "2026-12-24"
-    },
-    {
-      "id": "b42cab88-b426-4546-8ead-eff1732ce9bc",
-      "title": "call arun",
-      "completed": true,
-      "createdAt": "2026-12-23T16:35:18.195Z",
-      "dueDate": "2026-12-24"
     },
     {
       "id": "ec5c5af2-ba63-4760-999f-3de243892d96",

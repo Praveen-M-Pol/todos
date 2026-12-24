@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:18:49.190Z",
+  "updatedAt": "2026-12-24T09:18:50.946Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -118,7 +118,7 @@
     {
       "id": "2a97bb7e-9516-466d-a8f3-48e40b4deb9b",
       "title": "Call lekha pwc",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-20T22:15:34.095Z",
       "dueDate": "2026-12-24"
     },

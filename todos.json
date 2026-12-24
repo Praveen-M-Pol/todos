@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:38:12.849Z",
+  "updatedAt": "2026-12-24T09:18:49.190Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -125,7 +125,7 @@
     {
       "id": "b42cab88-b426-4546-8ead-eff1732ce9bc",
       "title": "call arun",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-23T16:35:18.195Z",
       "dueDate": "2026-12-24"
     },

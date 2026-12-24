@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:47:42.175Z",
+  "updatedAt": "2026-12-24T15:47:59.135Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -135,6 +135,13 @@
       "completed": false,
       "createdAt": "2026-12-23T16:35:59.034Z",
       "dueDate": "2026-12-24"
+    },
+    {
+      "id": "bec98b2f-907f-495e-be5e-358cbe48e610",
+      "title": "call prakruti wissen",
+      "completed": false,
+      "createdAt": "2026-12-24T15:47:59.134Z",
+      "dueDate": "2026-12-25"
     }
   ]
 }

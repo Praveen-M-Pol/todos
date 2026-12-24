@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:18:50.946Z",
+  "updatedAt": "2026-12-24T15:47:42.175Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -127,13 +127,6 @@
       "title": "call arun",
       "completed": true,
       "createdAt": "2026-12-23T16:35:18.195Z",
-      "dueDate": "2026-12-24"
-    },
-    {
-      "id": "fdb0e70a-b77a-4501-9521-6a0f1a5a821b",
-      "title": "complete AI test",
-      "completed": false,
-      "createdAt": "2026-12-23T16:35:39.690Z",
       "dueDate": "2026-12-24"
     },
     {

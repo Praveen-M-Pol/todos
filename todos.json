@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:31:09.658Z",
+  "updatedAt": "2026-12-28T16:31:13.196Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -132,7 +132,7 @@
     {
       "id": "fd45a111-4ecf-438e-855d-fec8727884a5",
       "title": "Check for gas agency",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-25T03:39:17.908Z",
       "dueDate": "2026-12-25"
     },

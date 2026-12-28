@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:31:13.196Z",
+  "updatedAt": "2026-12-28T16:31:15.729Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -125,7 +125,7 @@
     {
       "id": "21513cb5-108b-420e-ace7-9949cea2f560",
       "title": "Bring channa",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-25T03:39:08.918Z",
       "dueDate": "2026-12-25"
     },

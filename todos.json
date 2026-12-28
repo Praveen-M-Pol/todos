@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:54:25.495Z",
+  "updatedAt": "2026-12-28T16:31:00.549Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -149,6 +149,13 @@
       "completed": false,
       "createdAt": "2026-12-26T04:54:25.489Z",
       "dueDate": "2027-01-01"
+    },
+    {
+      "id": "9fe5b86d-5bcc-4f73-bdb7-e694abb18b8c",
+      "title": "Ask kashish for the slots",
+      "completed": false,
+      "createdAt": "2026-12-28T16:31:00.542Z",
+      "dueDate": "2026-12-29"
     }
   ]
 }

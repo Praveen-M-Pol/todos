@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:31:00.549Z",
+  "updatedAt": "2026-12-28T16:31:06.217Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -107,13 +107,6 @@
       "title": "Cybersecurity",
       "completed": false,
       "createdAt": "2026-12-16T18:26:57.626Z"
-    },
-    {
-      "id": "c4fe7ff3-2baf-4f7e-917c-9cabe338983e",
-      "title": "Call kadakol",
-      "completed": false,
-      "createdAt": "2026-12-20T22:14:35.340Z",
-      "dueDate": "2026-12-21"
     },
     {
       "id": "ec5c5af2-ba63-4760-999f-3de243892d96",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:31:43.673Z",
+  "updatedAt": "2026-12-28T16:32:03.973Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -84,7 +84,7 @@
     {
       "id": "ee4f98f4-22e4-42ac-b554-2f09dfce699d",
       "title": "Python",
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-15T05:31:32.705Z",
       "dueDate": "2026-12-24"
     },

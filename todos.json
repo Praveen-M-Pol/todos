@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:32:50.763Z",
+  "updatedAt": "2026-12-28T16:33:00.541Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -47,13 +47,6 @@
       "createdAt": "2026-12-05T08:06:02.065Z"
     },
     {
-      "id": "fb69aa99-8d81-4200-830a-078f3f1039b8",
-      "title": "Visit shiva temple",
-      "completed": true,
-      "createdAt": "2026-12-06T15:24:43.628Z",
-      "dueDate": "2026-12-28"
-    },
-    {
       "id": "89412366-e658-4440-ae1f-295c313c6278",
       "title": "CDN",
       "completed": false,
@@ -84,13 +77,6 @@
       "createdAt": "2026-12-14T05:13:54.600Z"
     },
     {
-      "id": "ee4f98f4-22e4-42ac-b554-2f09dfce699d",
-      "title": "Python",
-      "completed": true,
-      "createdAt": "2026-12-15T05:31:32.705Z",
-      "dueDate": "2026-12-24"
-    },
-    {
       "id": "646eb763-dd9f-4743-9aa6-62f9980dfe55",
       "title": "Collet rental agreement",
       "completed": false,
@@ -108,34 +94,6 @@
       "title": "Cybersecurity",
       "completed": false,
       "createdAt": "2026-12-16T18:26:57.626Z"
-    },
-    {
-      "id": "ec5c5af2-ba63-4760-999f-3de243892d96",
-      "title": "enquire epam interview",
-      "completed": true,
-      "createdAt": "2026-12-23T16:35:59.034Z",
-      "dueDate": "2026-12-24"
-    },
-    {
-      "id": "bec98b2f-907f-495e-be5e-358cbe48e610",
-      "title": "call prakruti wissen",
-      "completed": true,
-      "createdAt": "2026-12-24T15:47:59.134Z",
-      "dueDate": "2026-12-28"
-    },
-    {
-      "id": "21513cb5-108b-420e-ace7-9949cea2f560",
-      "title": "Bring channa",
-      "completed": true,
-      "createdAt": "2026-12-25T03:39:08.918Z",
-      "dueDate": "2026-12-25"
-    },
-    {
-      "id": "fd45a111-4ecf-438e-855d-fec8727884a5",
-      "title": "Check for gas agency",
-      "completed": true,
-      "createdAt": "2026-12-25T03:39:17.908Z",
-      "dueDate": "2026-12-25"
     },
     {
       "id": "c143f3a6-bbb9-4f42-9630-f4d3b9a91135",

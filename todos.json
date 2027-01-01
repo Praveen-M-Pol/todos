@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:15:32.011Z",
+  "updatedAt": "2027-01-01T14:51:11.367Z",
   "todos": [
     {
       "id": "5edeffa1-1683-43fe-a1a2-debc2d794bae",
@@ -122,6 +122,13 @@
       "completed": false,
       "createdAt": "2026-12-30T11:15:10.875Z",
       "dueDate": "2027-01-04"
+    },
+    {
+      "id": "b3fa6c90-a0d0-4f71-a5dc-0915291cd365",
+      "title": "Complete both the tests",
+      "completed": false,
+      "createdAt": "2027-01-01T14:51:11.334Z",
+      "dueDate": "2027-01-02"
     }
   ]
 }
